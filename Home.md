@@ -1,1 +1,3 @@
-Welcome to our super awesome wiki for our super awesome open project
+Add contact details here
+
+* Lewis Freeman, (student number) 101115073, (phone number) 0432320376
