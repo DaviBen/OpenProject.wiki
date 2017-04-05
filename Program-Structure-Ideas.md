@@ -10,6 +10,6 @@ phong: so something like avail[,] = [time, yes/no]. eg. [1230, 1]. time in 24 hr
 * Hour(?) (contains the data of a single unit of time, e.g. if busy or not. Stored in a 2d array for timetable data)
 *Comparer (Takes in a set of time tables and reads their arrays of hours and spits out the output based upon available times found)
 
-phong: I think 30 mins will allow for more flexibility
+phong: I think 30 mins blocks will allow for more flexibility
 
 -Lewis (I might make a UML diagram of this sometime)
