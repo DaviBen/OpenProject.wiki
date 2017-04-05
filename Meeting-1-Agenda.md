@@ -9,12 +9,13 @@ Information Updates/Reminders
 
 Decisions Needed
 ================
-D1 - Who will create the github repository and add the other team members? BD
-D2 - Who will upload the meeting agenda and minutes to the github wiki? BD
-D3 - Who will collate the vision board/ document and submit it to doubtfire? LF
-D4 - Who will fulfill each of the roles within the team? 
-D5 - Who will create and add team members to team slack, trello, and toggl accounts? BD
-D6 - Who will contact Bao with group details LF
+* Who will create the github repository and add the other team members? BD
+* Who will upload the meeting agenda and minutes to the github wiki? BD
+* Who will collate the vision board/ document and submit it to doubtfire? LF
+* Who will fulfill each of the roles within the team? 
+* Who will create and add team members to team slack, trello, and toggl accounts? BD
+* Who will contact Bao with group details LF
+
 General Items
 =============
 * A project github needs to be created including a wiki with a copy of the meeting agenda and minutes. Agendas and minutes should be archived in the wiki on a weekly basis
