@@ -1,0 +1,2 @@
+As the team has discussed they are most comfortable with C#, it has been decided the code will be written in C# and thus the default coding standard for .NET languages at Swinburne has been chosen until further discussion.
+* http://swinbrain.ict.swin.edu.au/wiki/Swinburne_.NET_Coding_Standard
