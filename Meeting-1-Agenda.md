@@ -1,10 +1,12 @@
 Meeting Agenda for BLP Open Project Group
 Date/Location: 04-04-2017 at 12:30 in The Atrium
 Information Updates/Reminders
+
 =============================
 * This week will mostly be about organising who's doing what, organising formats for communication, who will fit what role, etc
 * The vision document's cutoff date on doubtfire is this Friday 7/4
 * Everyone should be able to access the group's github, trello, slack and if we decide to use it, toggl
+
 Decisions Needed
 ================
 D1 - Who will create the github repository and add the other team members? BD
