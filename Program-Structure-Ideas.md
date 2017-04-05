@@ -4,7 +4,7 @@ Classes:
 
 phong: If we are unable to produce a gui similar to what Ben uses at work then we can leave instructions in the text file with the default format?
 
-Lewis: Sounds like a good way to provide structure input if we cannot add a GUI
+Lewis: Sounds like a good way to provide structured input if we cannot add a GUI
 eg. This text file will show you how to input your availability... 'data to input'
 * Timetable (The object in which the timetable data will be stored, each timetable contains a 2d Array? of hours to represent the data)
 
