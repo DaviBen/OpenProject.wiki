@@ -5,4 +5,4 @@ Classes:
 * Hour(?) (contains the data of a single unit of time, e.g. if busy or not. Stored in a 2d array for timetable data)
 *Comparer (Takes in a set of time tables and reads their arrays of hours and spits out the output based upon available times found)
 
--Lewis
+-Lewis (I might make a UML diagram of this sometime)
