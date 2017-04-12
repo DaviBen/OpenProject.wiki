@@ -1,5 +1,6 @@
 Meeting Agenda for Library Room
-Date/Location: 12-04-2017 at HH:MM in Library Study Roomv 1F
+
+Date/Location: 12-04-2017 at 14:30 in Library Study Room 1F
 
 Information Updates/Reminders
 =============================
