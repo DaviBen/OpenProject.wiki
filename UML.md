@@ -22,4 +22,19 @@ Details on each class
 * After a successful Deformat method, GetTimeTable will call LoadTimeTable
 * LoadTimeTable will take the newly Deformated content and turn it into a TimeTable object which it then passes back to GetTimeTable which in turn passes it back to Main
 
-# Work in progress
+**TimeTable**
+* Contains a 2D array of Blocks (half hour intervals)
+* In the contructor it will initialise the array then set all the blocks to being empty (not taken)
+* Will contain a method of telling it to set a certain element (block) to taken or non-preferred status
+* Contains another method taking in an hour and time then returning the corresponding Blocks status 
+
+**Block**
+* represents a half hour interval, stored in a 2D array in TimeTables
+* Uses the avalibility enum as its status, has property to return this value
+
+**Comparer**
+* Created by program, takes in a list of timetables and then calls the compare method passing them over
+* The compare method will construct a string based upon overlapping free times for each timetable (nested for/foreach loops)
+
+**Possible variations**
+* Comparer could create a timetable then have another class/method to output a timetable
