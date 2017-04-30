@@ -1,4 +1,4 @@
-Actual UML diagram available in Slack and on request (can only upload images to GitHub wiki via link)
+![UML Diagram](https://github.com/DaviBen/OpenProject/blob/master/OpenProject/Resources/images/CompareUML.png)
 
 Details on each class
 
