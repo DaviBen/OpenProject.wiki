@@ -1,4 +1,5 @@
 (works better in a actual text file)
+
 ------M-T-W-T-F-S-S;
 
 00:00- - - - - - - ;
