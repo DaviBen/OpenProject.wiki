@@ -1,4 +1,4 @@
-(works better in a actual text file)
+(works better in an actual text file)
 
 ------M-T-W-T-F-S-S;
 
